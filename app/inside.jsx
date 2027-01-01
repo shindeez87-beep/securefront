@@ -1,4 +1,5 @@
 import { contactHref } from "./content";
+const whatsappHref = "https://wa.me/254723114840?text="+encodeURIComponent("Hello SecureFront, I would like to request a confidential introductory consultation.");
 
 export default function Inside({ label, title, description, interest, children }) {
   return (
@@ -15,10 +16,10 @@ export default function Inside({ label, title, description, interest, children }
         <section className="inside-hero"><div className="wrap">
           <a className="inside-back" href="/">Home</a><p className="eyebrow light"><span></span>{label}</p>
           <h1>{title}</h1><p className="lead">{description}</p>
-          <a className="button primary" href={contactHref(interest)}>Request a confidential consultation</a>
+          <a className="button primary" href={whatsappHref} target="_blank" rel="noopener noreferrer">Request a consultation on WhatsApp</a>
         </div></section>
         <section className="wrap inside-content">{children}
-          <aside className="inside-cta"><h2>Discuss your requirements.</h2><p>Please do not include sensitive case details, identity documents or confidential evidence in your initial enquiry.</p><a className="button navy" href={contactHref(interest)}>Prepare an email enquiry</a></aside>
+          <aside className="inside-cta"><h2>Discuss your requirements.</h2><p>Please do not include sensitive case details, identity documents or confidential evidence in your initial enquiry.</p><a className="button navy" href="tel:+254723114840">Call SecureFront</a> <a className="button" href={contactHref(interest)}>Other contact options</a></aside>
         </section>
       </main>
       <footer><div className="wrap footer-bottom"><span>© 2026 SecureFront Investigative Consultancy Ltd.</span><a href="/#contact">Contact SecureFront</a></div></footer>
