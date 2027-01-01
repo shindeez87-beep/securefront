@@ -2,6 +2,68 @@ export const siteUrl = "https://www.securefront.co.ke";
 
 export const services = [
   {
+    "slug": "security-risk-consultancy",
+    "title": "Security & Risk Consultancy in Nairobi, Kenya",
+    "description": "Practical, evidence-led security risk assessments and advisory for businesses, institutions and professional teams in Kenya and East Africa.",
+    "audience": "Business owners, corporate security, operations, legal and risk teams, and institutions seeking independent security advisory.",
+    "items": [
+      "Organisational and security risk assessments",
+      "Review of policies, governance, escalation and incident-response arrangements",
+      "Fraud, information-handling and supplier-risk controls",
+      "Business continuity and resilience recommendations"
+    ],
+    "deliverables": [
+      "Agreed scope and assessment priorities",
+      "A documented risk register and prioritised recommendations",
+      "A practical management action plan"
+    ],
+    "note": "SecureFront’s consultancy is distinct from guarding or protective operations. Any regulated service is subject to applicable licensing, written authority and agreed scope.",
+    "interest": "Security & risk consultancy",
+    "faqs": [
+      {
+        "q": "What is a security risk assessment?",
+        "a": "It is a structured review of threats, vulnerabilities, controls and response arrangements, leading to practical recommendations appropriate to your organisation."
+      },
+      {
+        "q": "Can we request a confidential discussion before committing?",
+        "a": "Yes. Share only the general nature of your requirement initially; agreed scope, fees and whether specialist support is appropriate can be discussed privately."
+      }
+    ]
+  },
+  {
+    "slug": "investigation-support-for-advocates",
+    "title": "Investigation & Evidence Support for Advocates and Law Firms in Kenya",
+    "description": "Confidential, evidence-led research and investigation support for advocates, law firms and in-house legal teams in Nairobi and across Kenya, subject to agreed lawful scope.",
+    "audience": "Advocates, litigation and dispute-resolution teams, intellectual property counsel, in-house legal departments and other authorised professionals.",
+    "items": [
+      "Authorised public-record research and corporate due diligence",
+      "Structured review, indexing and chronology of lawfully obtained records and evidence",
+      "Fact-finding support for corporate fraud, procurement concerns and intellectual property matters, subject to applicable authority",
+      "Written factual findings, documented sources and limitations to support counsel’s assessment"
+    ],
+    "deliverables": [
+      "Agreed scope, confidentiality arrangements and conflict checks",
+      "Source and evidence register, chronology and factual observations",
+      "A concise factual report with limitations and unresolved questions"
+    ],
+    "note": "SecureFront does not practise law or offer legal representation. Counsel retains responsibility for legal advice, privilege, court filings and evidentiary decisions. Regulated investigative work is undertaken only where legally authorised.",
+    "interest": "Advocates & law firms",
+    "faqs": [
+      {
+        "q": "Can SecureFront work on behalf of an advocate?",
+        "a": "We welcome enquiries from advocates and authorised legal teams. We first confirm the lawful scope, authority, potential conflicts and information-handling requirements before agreeing an engagement."
+      },
+      {
+        "q": "Do you provide legal opinions or guarantee evidence admissibility?",
+        "a": "No. We focus on factual research and documentation; the instructing advocate determines legal strategy, privilege and evidentiary requirements."
+      },
+      {
+        "q": "What details should I provide in an initial enquiry?",
+        "a": "Only your organisation, a broad description of the requirement and preferred contact details. Please do not send names, case files or sensitive evidence until secure arrangements and scope have been agreed."
+      }
+    ]
+  },
+  {
     slug: "brand-protection",
     title: "Brand Protection Services",
     description: "Protect legitimate brands, distribution channels and consumer trust through proportionate, evidence-led assessments.",
