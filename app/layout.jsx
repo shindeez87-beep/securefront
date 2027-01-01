@@ -3,10 +3,10 @@ import { siteUrl } from "./content";
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
-  title: "SecureFront Kenya | Investigations, Due Diligence & Brand Protection",
-  description: "Nairobi-based investigations, brand protection, corporate due diligence, AML/CFT advisory and professional training for organisations in Kenya and East Africa.",
+  title: "Security & Investigations Consultancy Nairobi, Kenya | SecureFront",
+  description: "SecureFront is a Nairobi-based security and investigations consultancy supporting businesses, advocates and law firms with corporate investigations, due diligence, brand protection and risk advisory.",
   icons: { icon: "/assets/favicon.svg" },
-  openGraph: {siteName:"SecureFront", type:"website", locale:"en_KE", title:"SecureFront Kenya | Investigations, Due Diligence & Brand Protection",description:"Evidence-led investigations, advisory, brand protection and professional training in Kenya and East Africa."},
+  openGraph: {siteName:"SecureFront", type:"website", locale:"en_KE", title:"Security & Investigations Consultancy Nairobi, Kenya | SecureFront",description:"Security risk consultancy, evidence-led investigations, due diligence and brand protection for businesses and legal teams in Kenya."},
 };
 export const viewport = { themeColor: "#071b29" };
 export default function RootLayout({ children }) {
