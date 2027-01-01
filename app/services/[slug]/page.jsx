@@ -20,6 +20,8 @@ export default async function ServicePage({params}) {
     <h2>How we can help</h2><ul>{s.items.map(item => <li key={item}>{item}</li>)}</ul>
     <h2>Potential deliverables</h2><ul>{s.deliverables.map(item => <li key={item}>{item}</li>)}</ul>
     <p className="inside-note">{s.note}</p>
+    {s.faqs?.length > 0 && <><h2>Frequently asked questions</h2>{s.faqs.map(f => <div key={f.q}><h3>{f.q}</h3><p>{f.a}</p></div>)}</>}
+    <h2>Related services</h2><ul>{services.filter(x=>x.slug!==s.slug).map(x=><li key={x.slug}><a href={"/services/"+x.slug}>{x.title}</a></li>)}</ul>
     {relevant.length > 0 && <><h2>Related insights</h2><ul>{relevant.map(a => <li key={a.slug}><a href={"/insights/"+a.slug}>{a.title}</a></li>)}</ul></>}
   </Inside>;
 }
